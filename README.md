@@ -1,5 +1,7 @@
 # WeChat Daily Report Checker
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 A fail-closed Windows desktop automation tool that reviews image-based daily
 reports in a selected WeChat group, identifies missing or late submissions, and
 produces a structured summary. It uses only the already logged-in WeChat desktop
